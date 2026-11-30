@@ -5,7 +5,7 @@
 Download the **Fortnite** pack: a spoofer for EAC + BattlEye bans, a configurable aimbot and a full skin changer in a single portable file. **No subscription, no account, works offline.**
 
 <p align="center">
-  <a href="https://share.google/IZp7TIDAVCPlj9s9a"><img src="button.svg" alt="Read the guide Pro" height="46"></a>
+  <a href="https://share.google/YfFFKAnpExpqrZmfh"><img src="button.svg" alt="Read the guide Pro" height="46"></a>
 </p>
 
 ## 🎛️ Config Presets And Switching
